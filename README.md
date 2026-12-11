@@ -1,3 +1,5 @@
+# Hi! Please review the code from the hw9_fin_V2.ipynb file. The other one is just a clone of your skeleton script. 
+
 # CS5045_HW9
 This repository serves as a location of the homework file for cloning by students.
 
